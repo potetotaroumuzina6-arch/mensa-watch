@@ -14,7 +14,7 @@ jobs:
         env:
           LINE_CHANNEL_TOKEN: ${{ secrets.LINE_CHANNEL_TOKEN }}
           LINE_USER_ID: ${{ secrets.LINE_USER_ID }}
-          WATCH_KEYWORDS: "福島県"
+          WATCH_KEYWORDS: "東京都"
       - name: 状態を保存
         run: |
           git config user.name "bot"
